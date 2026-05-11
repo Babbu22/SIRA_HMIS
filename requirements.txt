@@ -1,0 +1,6 @@
+pytest
+pytest-playwright
+playwright
+python-dotenv
+pytest-html
+allure-pytest
